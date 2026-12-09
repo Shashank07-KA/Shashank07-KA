@@ -1,4 +1,7 @@
 
+<p align="center">
+  <img src="Futuristic%20Developer%20Banner%20in%20Gold%20and%20Navy.png" width="100%" alt="MEDA K SHASHANK GitHub Banner">
+</p>
 <h1 align="center">MEDA K SHASHANK</h1>
 
 <h3 align="center">Aspiring Software Developer | AI & Future Technologies Student</h3>
